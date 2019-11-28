@@ -70,11 +70,11 @@ This extension contains a set of queries which will be run against the Schema of
 ## How to use Bat File
 If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
 Points to check before using bat tool.
-1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.AnalysisConfiguration".
+1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "com.castsoftware.uc.Calibration".
 2. In this folder "onboarding.bat" file available. 
 3. Right click and open in notepad++.
 4. Provide the required details and then execute it.
-5. In the same folder config.properties file is also available which contains the threshold value for calculating the AEFP/AETP ratio. Please do not delete this it will impact or raise an error during snapshot.
+5. In the same folder config.properties file is also available which contains the threshold value for calculating the Calibration ratio. Please do not delete this it will impact or raise an error during snapshot.
 
 <a name="KnownIssues"></a>
 ## Known issues
