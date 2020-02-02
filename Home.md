@@ -48,6 +48,13 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
 
 <a name="Operation"></a>
 ## Operation instructions
+<a name="Contains"></a>
+### What this extension Contains
+This extension contains %.dlm.xml files with rules for standard patterns identified over a period.
+<a name="Operate"></a>
+### How does it connect/Operate?
+This is a User Community Extension which contains the dlm.xml file.Download the extension but do not install this extension using server manager. You will find the %.dlm.xml file which need to be added in CMS Production Common tab. Once included, you need to re-run the analysis.
+Note: You can first test the patterns for your application and then configure it in CMS.
 Source preparation and analysis configuration instructions
 FP supported license key to be used.
 
@@ -64,7 +71,11 @@ The output will be shown in "Execute" tab of CMS in "Reports and Logs" section w
 <a name="expect"></a>
 ## What results can you expect?
 
-This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook.<br/>
+This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.
+
+**Focus of this Extension is:**
+* Generic Configuration Overview which includes Application name, System name, Version Name and Date, Log Location, Large Storage Area (LISA, LTSA) Location, Delivery Location and Deployment Location.
+* Configuration Overview for Technologies like Java, .Net, Mainframe, C/C++
 
 <a name="Bat"></a>
 ## How to use Bat File
