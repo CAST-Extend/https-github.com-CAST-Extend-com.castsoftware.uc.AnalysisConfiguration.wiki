@@ -58,7 +58,7 @@ Note: You can first test the patterns for your application and then configure it
 Source preparation and analysis configuration instructions
 FP supported license key to be used.
 
-config.properties file is also available in the same folder which contains the threshold value for AnalysisConfiguration. Please do not delete this it will impact or raise an error during snapshot.
+config.properties file is also available in the same folder which contains the threshold value for checking the  Analysis Configuration. Please do not delete this it will impact or raise an error during snapshot.
 
 <a name="Analysis"></a>
 ### Analysis processing
@@ -74,7 +74,6 @@ The output will be shown in "Execute" tab of CMS in "Reports and Logs" section w
 This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.
 
 **Focus of this Extension is:**
-* Generic Configuration Overview which includes Application name, System name, Version Name and Date, Log Location, Large Storage Area (LISA, LTSA) Location, Delivery Location and Deployment Location.
 * Configuration Overview for Technologies like Java, .Net, Mainframe, C/C++
 
 <a name="Bat"></a>
