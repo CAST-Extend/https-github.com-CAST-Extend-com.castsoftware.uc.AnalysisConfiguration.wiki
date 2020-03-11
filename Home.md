@@ -5,7 +5,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
-- [CAST AIP versions compatibility](#AIPcompatibility)
+- [AIP Console compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)  
@@ -24,13 +24,13 @@ The Validation Extension executes page displays the results for the application 
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-This extension should be used for an application which will be re-scanned through CAST AIP.  
+This extension should be used for an application which will be onboarded/re-scanned through AIP Console/AIP Core.
 
 
 <a name="AIPcompatibility"></a>
-## CAST AIP compatibility
+## AIP Console compatibility
+This extension is tested in AIP Console 1.14.x on AIP Core 8.3.x
 
-This extension is tested on 8.3.x
 
 <a name="SupportedDBMS"></a>
 ## Supported DBMS servers
@@ -46,19 +46,6 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 Extension should be downloaded and installed as per standard documentation mentioned here :
 https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
 
-<a name="Operation"></a>
-## Operation instructions
-<a name="Contains"></a>
-### What this extension Contains
-This extension contains %.dlm.xml files with rules for standard patterns identified over a period.
-<a name="Operate"></a>
-### How does it connect/Operate?
-This is a User Community Extension which contains the dlm.xml file.Download the extension but do not install this extension using server manager. You will find the %.dlm.xml file which need to be added in CMS Production Common tab. Once included, you need to re-run the analysis.
-Note: You can first test the patterns for your application and then configure it in CMS.
-Source preparation and analysis configuration instructions
-FP supported license key to be used.
-
-config.properties file is also available in the same folder which contains the threshold value for checking the  Analysis Configuration. Please do not delete this it will impact or raise an error during snapshot.
 
 <a name="Analysis"></a>
 ### Analysis processing
@@ -66,7 +53,7 @@ The extension will work after snapshot level (after all analyzers).
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in "Execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+The output will be shown in Details Section of AIP Console and "Execute" tab of CMS in "Reports and Logs" section with a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
@@ -98,3 +85,5 @@ Points to check before using bat tool.
 ##  Release Notes
 #### Version 1.0.0
 - Initial publication
+#### Version 1.0.1
+- Fixed the empty sheet generation issue
