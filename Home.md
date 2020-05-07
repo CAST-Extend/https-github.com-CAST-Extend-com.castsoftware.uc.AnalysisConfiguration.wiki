@@ -22,11 +22,11 @@ Welcome to the com.castsoftware.uc.AnalysisConfiguration wiki!
 
 CAST AIP is a complete solution for measuring an application. It becomes very critical to ensure that the application is configured right, and the analysis results are complete. This kit is an effort to ensure that all the configurations are done right, and the analysis results are complete. This is focused on doing the maximum checks in the minimum time as it comes up as a package of results rather than individual doing the individual checks. 
 
-The Validation Extension executes page displays the results for the application having been run automatically as part of the after_snapshot extensions. The detail of the validation check results and actions are shown and explained below. <br/>Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required".
+This extension will produce an Excel document as output including the configuration, in separated sheets, for technologies used in the application as Java, .NET and C/C++.
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-This extension should be used when analyzing Java, .NET, Mainframe, or C++ applications when doing onboarding or re-scan, especially if using AIP Console.
+This extension should be used when analyzing Java, .NET, or C/C++ applications when doing onboarding or re-scan, especially if using AIP Console.
 
 <a name="AIPcompatibility"></a>
 ## AIP Console compatibility
@@ -70,10 +70,30 @@ The extension will produce an Excel report as output. Validate that the report w
 <a name="expect"></a>
 ## What results can you expect?
 
-This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.
+This extension will produce an Excel document as output including the configuration, in separated sheets, for application technologies as Java, .NET and C/C++.
 
-**Focus of this Extension is:**
-* Configuration Overview for Technologies like Java, .Net, Mainframe, C/C++
+The information provided for each technology is the following:
+
+* **Java**: Configured analysis options for JEE analysis. See [JEE - Analysis configuration](https://doc.castsoftware.com/display/TECHNOS/JEE+-+Analysis+configuration#JEE-Analysisconfiguration-Technologyoptions) for more information.
+  * Java Version
+  * Hibernate Version
+  * Struts Usage
+  * Spring Usage
+  * JSF Usage
+  * EJB Usage
+  * Java Archive Paths
+  * Java Class Paths
+
+* **.NET**: Configured analysis options for .NET analysis. See [.NET - Analysis configuration](https://doc.castsoftware.com/display/TECHNOS/.NET+-+Analysis+configuration#id-.NET-Analysisconfiguration-DefaultScripting) for more information.
+  * .Net Scripting Language
+
+* **C/C++**: Configured analysis options for C/C++ analysis. See [C and Cpp - Analysis configuration](https://doc.castsoftware.com/display/TECHNOS/C+and+Cpp+-+Analysis+configuration#CandCpp-Analysisconfiguration-Technologyoptions) for more information.
+  * CPP Analyzer
+  * GUI
+  * STL Usage
+  * C File Extns
+  * CPP Analysis type
+  * C/C++ Include path
 
 <a name="Bat"></a>
 ## How to execute from CLI
@@ -101,7 +121,7 @@ None reported yet. Please report the issues to tooling team
 
 <a name="Limitations"></a>
 ## Limitations and potential enhancements
-- Only Java, Dotnet, Mainframe and C++ Technologies are covered
+- Only Java, .NET and C/C++ Technologies are covered
 
 <a name="RN"></a>
 ##  Release Notes
