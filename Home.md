@@ -26,7 +26,7 @@ This extension will produce an Excel document as output including the configurat
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-This extension should be used when analyzing Java, .NET, or C/C++ applications when doing onboarding or re-scan, especially if using AIP Console.
+This extension should be used when analyzing Java, .NET, Mainframe or C/C++ applications when doing onboarding or re-scan, especially if using AIP Console.
 
 <a name="AIPcompatibility"></a>
 ## AIP Console compatibility
@@ -95,6 +95,8 @@ The information provided for each technology is the following:
   * CPP Analysis type
   * C/C++ Include path
 
+* **Mainframe**: Configured analysis options for Mainframe analysis. See [Mainframe - Analysis configuration](https://doc.castsoftware.com/display/TECHNOS/Mainframe+-+Analysis+configuration) for more information.
+
 <a name="Bat"></a>
 ## How to execute from CLI
 If the extension has been installed after the execution of analysis/snapshot, it can be executed via CLI using an included BAT tool:
@@ -121,7 +123,7 @@ None reported yet. Please report the issues to tooling team
 
 <a name="Limitations"></a>
 ## Limitations and potential enhancements
-- Only Java, .NET and C/C++ Technologies are covered
+- Only Java, .NET, Mainframe and C/C++ Technologies are covered
 
 <a name="RN"></a>
 ##  Release Notes
