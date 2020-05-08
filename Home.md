@@ -22,11 +22,11 @@ Welcome to the com.castsoftware.uc.AnalysisConfiguration wiki!
 
 CAST AIP is a complete solution for measuring an application. It becomes very critical to ensure that the application is configured right, and the analysis results are complete. This kit is an effort to ensure that all the configurations are done right, and the analysis results are complete. This is focused on doing the maximum checks in the minimum time as it comes up as a package of results rather than individual doing the individual checks. 
 
-This extension will produce an Excel document as output including the configuration, in separated sheets, for technologies used in the application as Java, .NET and C/C++.
+This extension will produce an Excel document as output including the configuration, in separate sheets, for technologies used in the application as Java, .NET, Mainframe, and C/C++.
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-This extension should be used when analyzing Java, .NET, Mainframe or C/C++ applications when doing onboarding or re-scan, especially if using AIP Console.
+This extension should be used when analyzing Java, .NET, Mainframe, or C/C++ applications when doing onboarding or re-scan, especially if using AIP Console.
 
 <a name="AIPcompatibility"></a>
 ## AIP Console compatibility
@@ -70,7 +70,7 @@ The extension will produce an Excel report as output. Validate that the report w
 <a name="expect"></a>
 ## What results can you expect?
 
-This extension will produce an Excel document as output including the configuration, in separated sheets, for application technologies as Java, .NET and C/C++.
+This extension will produce an Excel document as output including the configuration, in separated sheets, for application technologies as Java, .NET, Mainframe, and C/C++.
 
 The information provided for each technology is the following:
 
@@ -123,7 +123,7 @@ None reported yet. Please report the issues to tooling team
 
 <a name="Limitations"></a>
 ## Limitations and potential enhancements
-- Only Java, .NET, Mainframe and C/C++ Technologies are covered
+- Only Java, .NET, Mainframe, and C/C++ Technologies are covered
 
 <a name="RN"></a>
 ##  Release Notes
