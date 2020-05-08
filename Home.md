@@ -48,7 +48,7 @@ Please see:
 * [Download an extension](https://doc.castsoftware.com/display/EXTEND/Download+an+extension)
 * [Install and extension](https://doc.castsoftware.com/display/EXTEND/Install+an+extension)
 
-The latest release status of this [extension](https://extendng.castsoftware.com/#/extension?id=com.castsoftware.uc.dlmvalidation&version=latest) can be seen when downloading it from the CAST Extend server.
+The latest release status of this [extension](https://extendng.castsoftware.com/#/extension?id=com.castsoftware.uc.analysisconfiguration&version=latest) can be seen when downloading it from the CAST Extend server.
 
 <a name="Operation and Analysis"></a>
 ## Operation instructions
